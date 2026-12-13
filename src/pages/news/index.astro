@@ -4,7 +4,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 const news = (await getCollection('news')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
-const [featured, ...articles] = news;
+const featured = news.find(({ data }) => data.featured) ?? news[0];
+const articles = news.filter((article) => article !== featured);
 const formatDate = (date: Date) => new Intl.DateTimeFormat('fr-BE', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(date);
 ---
 <BaseLayout title="News" description="Une veille sur l’authentification, la signature électronique et l’identité numérique, avec un regard produit et UX.">

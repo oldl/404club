@@ -80,6 +80,7 @@ const news = defineCollection({
     title: z.string(),
     date: z.coerce.date(),
     summary: z.string(),
+    featured: z.boolean().optional(),
   }),
 });
 

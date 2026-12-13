@@ -1,6 +1,7 @@
 ---
 title: "EUDI Wallet Tracker : où en est chaque pays européen ?"
 date: 2026-12-13
+featured: true
 summary: "Une carte et des fiches sourcées pour suivre les portefeuilles d’identité numérique dans 31 pays, repérer les pilotes et vérifier l’état des certifications."
 ---
 
